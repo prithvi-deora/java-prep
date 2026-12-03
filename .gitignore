@@ -1,0 +1,6 @@
+.env
+*.key
+application-local.properties
+.idea/
+target/
+*.class
